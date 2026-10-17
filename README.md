@@ -64,6 +64,8 @@ npm run package
 You'll have the `ziptest.webhapp` in `workdir`. This is what you should distribute so that the Holochain Launcher can install it.
 You will also have its subcomponent `ziptest.happ` in the same folder`.
 
+Do not publish this local build. Releases embed the frozen canonical happ, see [RELEASE.md](RELEASE.md).
+
 ## Documentation
 
 This repository is using these tools:
