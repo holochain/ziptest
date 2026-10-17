@@ -17,7 +17,7 @@ import { EntryRecord, ZomeClient } from '@holochain-open-dev/utils';
 import { collectionStore, type AsyncReadable, latestVersionOfEntryStore, pipe, joinAsync, sliceAndJoin, asyncDerived, type Writable, writable, get, type Unsubscriber, type Readable } from '@holochain-open-dev/stores';
 import type { ActionCommittedSignal } from '@holochain-open-dev/utils';
 import type { WeaveClient } from '@theweave/api';
-import { HoloHashMap } from '@holochain-open-dev/utils/dist/holo-hash-map';
+import { HoloHashMap } from '@holochain/client';
 import { getMyDna } from './util';
 import type { UnsubscribeFunction } from 'emittery';
 import { type Message, Stream, type Payload } from './stream';

@@ -11,7 +11,7 @@
   import { decodeHashFromBase64, encodeHashToBase64 } from "@holochain/client";
   import type { AgentPubKey } from "@holochain/client";
   import type { EntryRecord } from "@holochain-open-dev/utils";
-  import { HoloHashMap } from "@holochain-open-dev/utils/dist/holo-hash-map";
+  import { HoloHashMap } from "@holochain/client";
   import "@holochain-open-dev/profiles/dist/elements/agent-avatar.js";
   import AboutDialog from "./AboutDialog.svelte";
   import { stringifyHrl } from "@theweave/api";

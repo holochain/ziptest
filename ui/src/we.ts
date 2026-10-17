@@ -23,8 +23,6 @@ export const appletServices: AppletServices = {
       icon_src: ICON,
     },
   },
-  // Types of UI widgets/blocks that this Applet supports
-  blockTypes: {},
 
   getAssetInfo: async (
     appletClient: AppClient,

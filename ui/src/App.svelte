@@ -92,14 +92,6 @@
             case "main":
               // here comes your rendering logic for the main view
               break;
-            case "block":
-              switch (weaveClient.renderInfo.view.block) {
-                default:
-                  throw new Error(
-                    "Unknown applet-view block type:" +
-                      weaveClient.renderInfo.view.block
-                  );
-              }
             case "asset":
               if (!weaveClient.renderInfo.view.recordInfo) {
                 renderType = RenderType.Stream;
@@ -118,9 +110,6 @@
           switch (this.weaveClient.renderInfo.view.type) {
             case "main":
             // here comes your rendering logic for the cross-applet main view
-            //break;
-            case "block":
-            //
             //break;
             default:
               throw new Error("Unknown cross-applet-view render type.");
