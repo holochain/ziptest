@@ -9,9 +9,9 @@ the same DNA and network.
 ## The 0.7.x line is a new network
 
 DNA version 0.7.0 (Holochain 0.7.1, profiles 0.702.0) starts a new network.
-Holochain 0.7.1 changed the capability-grant format, so these zomes cannot start
-on a 0.7.0 conductor, and 0.7.0 and 0.7.1 conductors cannot gossip with each
-other. This line cannot see data from the previous 0.6.0-dev.0 release (DNA
+Holochain 0.7.1 changed the capability-grant format: zomes built for 0.7.0
+fail at init on a 0.7.1 conductor, so the DNA was rebuilt and its hash changed.
+This line cannot see data from the previous 0.6.0-dev.0 release (DNA
 0.3.0-dev.0 on Holochain 0.7.0), so a group has to upgrade together. It needs
 Moss 0.16.0-rc.1 or later. ZipTest has no Export/Import, so its test bunches
 and streams do not carry over.
