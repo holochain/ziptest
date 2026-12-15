@@ -3,6 +3,8 @@ import type {
   AppletServices,
   AssetInfo,
   RecordInfo,
+  SearchHit,
+  SearchOptions,
   WAL,
   WeaveServices,
 } from "@theweave/api";
@@ -56,12 +58,21 @@ export const appletServices: AppletServices = {
       };
     }
   },
+  // ZipTest holds no user-written text: stream messages are remote signals
+  // (never stored), test runs store only {reps, count, delay} numbers under a
+  // generated "nickname.timestamp" tag, and things are generated counters.
+  // Both search functions return no hits so Moss gets a clean answer.
   search: async (
-    appletClient: AppClient,
-    appletHash: AppletHash,
-    weServices: WeaveServices,
-    searchFilter: string
-  ): Promise<Array<WAL>> => {
-    return [];
-  },
+    _appletClient: AppClient,
+    _appletHash: AppletHash,
+    _weaveServices: WeaveServices,
+    _searchFilter: string
+  ): Promise<Array<WAL>> => [],
+  searchAssets: async (
+    _appletClient: AppClient,
+    _appletHash: AppletHash,
+    _weaveServices: WeaveServices,
+    _searchFilter: string,
+    _options: SearchOptions
+  ): Promise<Array<SearchHit>> => [],
 };
